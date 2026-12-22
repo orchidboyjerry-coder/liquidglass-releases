@@ -1,8 +1,8 @@
 {
-  "version": "3.3.17",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.17/LiquidGlass.exe",
-  "sha256": "2d31dd100ee87f30efd79878923b52ef11eb2c4deb90617ac1a5fa76e7e32118",
-  "size": 1529344,
-  "published_at": "2026-12-22T12:58:35Z",
-  "notes": "修复 Telegram 右键菜单和已读名单的黑色外框问题，避免干预原生弹窗透明层；减少 Codex 图谱重复绘制与右侧面板不可见节点的绘制开销。四套玻璃主题 CSS 和原生图谱功能保持不变。Windows x64 Release 交叉编译通过、锁定依赖 Rust 测试 76/76 通过。应用户要求先发布供实机试用，四款软件 Windows 实机性能与视觉终验尚待完成，保留 v3.3.16 作为回退版本。"
+  "version": "3.3.18",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.18/LiquidGlass.exe",
+  "sha256": "be5f7634ae346639a9eb641ab0e5b155a280ac7cb7ded74adac423e89892a5a1",
+  "size": 1544704,
+  "published_at": "2026-12-22T13:14:10Z",
+  "notes": "重点优化 Codex 长对话的样式计算和图谱点击响应。图谱只移动时，Rust 只发送坐标，减少左右面板重复处理。Grok Bot 减少重复测量，Obsidian 复用图谱数据，Telegram 加快玻璃边框绘制。保留原有玻璃、光晕、高亮、图谱与内嵌 ChatGPT。Windows x64 交叉编译通过，79 项 Rust 测试通过。四款软件的 Windows 实机流畅度与视觉效果仍待实测，保留 v3.3.17 可供回退。"
 }
