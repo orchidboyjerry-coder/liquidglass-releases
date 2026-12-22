@@ -1,8 +1,8 @@
 {
-  "version": "3.3.18",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.18/LiquidGlass.exe",
-  "sha256": "be5f7634ae346639a9eb641ab0e5b155a280ac7cb7ded74adac423e89892a5a1",
-  "size": 1544704,
-  "published_at": "2026-12-22T13:14:10Z",
-  "notes": "重点优化 Codex 长对话的样式计算和图谱点击响应。图谱只移动时，Rust 只发送坐标，减少左右面板重复处理。Grok Bot 减少重复测量，Obsidian 复用图谱数据，Telegram 加快玻璃边框绘制。保留原有玻璃、光晕、高亮、图谱与内嵌 ChatGPT。Windows x64 交叉编译通过，79 项 Rust 测试通过。四款软件的 Windows 实机流畅度与视觉效果仍待实测，保留 v3.3.17 可供回退。"
+  "version": "3.3.19",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.19/LiquidGlass.exe",
+  "sha256": "f5d615b84f5ebdf41d473d36d918a40a92d09fbb799e748498e7d58d3bdc123b",
+  "size": 1558528,
+  "published_at": "2026-12-22T14:34:50Z",
+  "notes": "修复 Codex 和内嵌阅览器浮动菜单重复套玻璃框架的问题，保留最外层玻璃、分组标题和菜单交互。图谱只移动时，Obsidian 到 Rust 再到 Codex 左右面板均只传坐标，保留完整图谱和原有视觉。减少右侧图谱重复计算与 Grok Bot 配色计算，优化 Telegram 边框和 Grok Bot 标题栏像素处理。Windows x64 交叉编译及 81 项 Rust 测试通过。已在模拟页面验证菜单及主要视觉、功能回归，实际 Windows 客户端流畅度和该截图场景仍待实机确认。保留 v3.3.18 可回退。"
 }
