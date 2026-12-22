@@ -1,0 +1,122 @@
+name: LiquidGlass approved release
+
+on:
+  push:
+    branches: [release-automation]
+    paths: [release/latest.json]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: liquidglass-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'orchidboyjerry-coder/liquidglass-releases' && github.ref == 'refs/heads/release-automation'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch exact approved staging commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q "$RUNNER_TEMP/liquidglass-release"
+          git -C "$RUNNER_TEMP/liquidglass-release" remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -C "$RUNNER_TEMP/liquidglass-release" fetch -q --depth=1 origin "$GITHUB_SHA"
+          git -C "$RUNNER_TEMP/liquidglass-release" checkout -q --detach FETCH_HEAD
+      - name: Validate exact release assets
+        id: validate
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/liquidglass-release"
+          python3 - <<'PY'
+          import hashlib, json, datetime, os, pathlib, re, struct
+          p = pathlib.Path('release')
+          names = {'LiquidGlass.exe', 'latest.json', 'SHA256SUMS.txt'}
+          assert set(x.name for x in p.iterdir()) == names
+          m = json.loads((p/'latest.json').read_bytes())
+          assert set(m) == {'version','url','sha256','size','published_at','notes'}
+          assert isinstance(m['version'], str) and re.fullmatch(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', m['version'])
+          tag = 'v' + m['version']
+          assert m['url'] == f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{tag}/LiquidGlass.exe"
+          assert isinstance(m['sha256'], str) and re.fullmatch(r'[0-9a-f]{64}', m['sha256'])
+          assert isinstance(m['published_at'], str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', m['published_at'])
+          datetime.datetime.strptime(m['published_at'], '%Y-%m-%dT%H:%M:%SZ')
+          assert isinstance(m['notes'], str) and m['notes'].strip()
+          b = (p/'LiquidGlass.exe').read_bytes()
+          assert type(m['size']) is int and len(b) >= 524288 and len(b) == m['size']
+          assert hashlib.sha256(b).hexdigest() == m['sha256']
+          assert (p/'SHA256SUMS.txt').read_bytes() == (m['sha256']+'  LiquidGlass.exe\n').encode('ascii')
+          assert b[:2] == b'MZ'
+          pe = struct.unpack_from('<I', b, 0x3c)[0]
+          assert b[pe:pe+4] == b'PE\0\0' and struct.unpack_from('<H', b, pe+4)[0] == 0x8664
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write('tag='+tag+'\n')
+          notes = m['notes']
+          if tag == 'v3.3.16':
+              notes += '\n\nWindows x64 Release 交叉编译通过，锁定依赖的 Rust 测试 74/74 通过。Windows 实机性能与视觉终验待完成，建议保留 v3.3.15 作为回退版本。'
+          pathlib.Path(os.environ['RUNNER_TEMP'], 'liquidglass-release-notes.txt').write_text(notes+'\n', encoding='utf-8')
+          print(f'{tag}: exact executable SHA-256 and size validated')
+          PY
+      - name: Upload a draft, verify all assets, then publish Latest
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.validate.outputs.tag }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/liquidglass-release"
+          export PREVIOUS_TAG="$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)"
+          python3 - <<'PY'
+          import os,re
+          def v(tag):
+              assert re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+', tag)
+              return tuple(map(int,tag[1:].split('.')))
+          assert v(os.environ['TAG']) > v(os.environ['PREVIOUS_TAG']), 'Refusing non-forward release'
+          PY
+          test -z "$(git ls-remote --tags origin "refs/tags/$TAG")"
+          gh release create "$TAG" release/LiquidGlass.exe release/latest.json release/SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target main --title "LiquidGlass $TAG" \
+            --notes-file "$RUNNER_TEMP/liquidglass-release-notes.txt" --draft --latest=false
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/liquidglass-draft.json"
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib
+          p = pathlib.Path('release')
+          matches = [r for r in json.loads(pathlib.Path(os.environ['RUNNER_TEMP'], 'liquidglass-draft.json').read_bytes()) if r['tag_name']==os.environ['TAG']]
+          assert len(matches)==1 and matches[0]['draft'] is True and matches[0]['prerelease'] is False
+          assets = matches[0]['assets']
+          assert len(assets)==3 and {a['name'] for a in assets}=={f.name for f in p.iterdir()}
+          for a in assets:
+              b = (p/a['name']).read_bytes()
+              assert a['state']=='uploaded' and a['size']==len(b)
+              assert a['digest']=='sha256:'+hashlib.sha256(b).hexdigest()
+          print('All three draft assets match exact local hashes and sizes')
+          PY
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$PREVIOUS_TAG"
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$TAG"
+      - name: Verify public automatic update and all three downloads
+        shell: bash
+        env:
+          TAG: ${{ steps.validate.outputs.tag }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/liquidglass-release"
+          base="https://github.com/$GITHUB_REPOSITORY/releases"
+          for attempt in 1 2 3 4 5; do
+            if curl -fsSL --max-time 30 "$base/latest/download/latest.json" -o "$RUNNER_TEMP/liquidglass-online.json" && cmp -s release/latest.json "$RUNNER_TEMP/liquidglass-online.json"; then
+              break
+            fi
+            if [ "$attempt" = 5 ]; then exit 1; fi
+            sleep 3
+          done
+          for asset in LiquidGlass.exe latest.json SHA256SUMS.txt; do
+            curl -fsSL --retry 2 --max-time 60 "$base/download/$TAG/$asset" -o "$RUNNER_TEMP/online-$asset"
+            cmp "release/$asset" "$RUNNER_TEMP/online-$asset"
+          done
+          echo "Public automatic update and release assets match the approved bytes"
