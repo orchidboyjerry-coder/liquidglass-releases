@@ -1,8 +1,8 @@
 {
-  "version": "3.3.16",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.16/LiquidGlass.exe",
-  "sha256": "fc17b08ab8dc0817299db8ef11e125a93b7539bc344706c55c215b73f3434bb4",
-  "size": 1524224,
-  "published_at": "2026-12-22T12:06:08Z",
-  "notes": "重点减少 Codex 在输入、滚动和流式输出时的重复样式计算，减少 ChatGPT 与 Grok Bot 页面无效扫描，优化 Obsidian 图谱同步和 Telegram 外框绘制，降低后台空闲唤醒开销。保留原有液态玻璃视觉设计、图谱、内嵌面板、托盘图标、自动更新和安全还原功能。"
+  "version": "3.3.17",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.17/LiquidGlass.exe",
+  "sha256": "2d31dd100ee87f30efd79878923b52ef11eb2c4deb90617ac1a5fa76e7e32118",
+  "size": 1529344,
+  "published_at": "2026-12-22T12:58:35Z",
+  "notes": "修复 Telegram 右键菜单和已读名单的黑色外框问题，避免干预原生弹窗透明层；减少 Codex 图谱重复绘制与右侧面板不可见节点的绘制开销。四套玻璃主题 CSS 和原生图谱功能保持不变。Windows x64 Release 交叉编译通过、锁定依赖 Rust 测试 76/76 通过。应用户要求先发布供实机试用，四款软件 Windows 实机性能与视觉终验尚待完成，保留 v3.3.16 作为回退版本。"
 }
