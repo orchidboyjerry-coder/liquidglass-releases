@@ -1,8 +1,1 @@
-{
-  "version": "3.3.20",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.20/LiquidGlass.exe",
-  "sha256": "c321948a698d27394223cb797755feb2509769354234577d8bfc4bd1e7d897fc",
-  "size": 1561088,
-  "published_at": "2026-12-22T14:52:33Z",
-  "notes": "继续优化 Codex 与右侧阅览器的操作流畅度：图谱高亮切换时只刷新实际变化区域，不再每次清整张画布；在尺寸或缩放不适合精确局部重绘时继续用原有完整绘制。复用精确配色，Rust 合并图谱坐标校验和变化检查。四份主题 CSS、图标、原生图谱、Telegram 外框及聊天实底效果和其他现有功能保持不变。已完成 Windows x64 Release 交叉编译、81 项 Rust 测试及离线视觉与功能回归。实际 Windows GPU 帧时间和点击、滚动、输入延迟仍待实机确认，可回退 v3.3.19。"
-}
+{"version":"3.3.21","url":"https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.21/LiquidGlass.exe","sha256":"e894f65abe1b9b063631b195ef40789c97afa8dcad02954a76e3f378ab2a37c4","size":1490944,"published_at":"2026-12-23T06:18:50Z","notes":"针对 Codex 更新后主内容区变白增加有限范围的兼容性修复，保留原有图谱、四款软件主题和托盘功能，不新增高频轮询。Windows 云端编译及离线回归通过；真实桌面效果仍需实机核验。"}
