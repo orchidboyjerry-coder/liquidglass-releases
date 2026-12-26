@@ -1,6 +1,6 @@
 {
-  "version": "3.3.37",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.37/LiquidGlass.exe",
-  "sha256": "222dc34e1ac43f512308d8692a842096acac156b7dfafb2ea5e4f96449ecd14e",
-  "notes": "修复浅色模式下 Codex 用户消息气泡不透明白蓝底块与双层叠加白色高光底"
+  "version": "3.3.38",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.38/LiquidGlass.exe",
+  "sha256": "b5228801123a7bf034f7422b3fa05aa6f644890944d0d251f38004226780ccd9",
+  "notes": "修复浅色模式 Codex 用户消息气泡与折叠遮罩白底，以及 Obsidian 实时图谱弹窗过白发雾与节点连线对比度"
 }
