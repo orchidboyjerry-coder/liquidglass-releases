@@ -1,0 +1,6 @@
+{
+  "version": "3.3.36",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.36/LiquidGlass.exe",
+  "sha256": "5727ebe13cc3bcdae7c94af81e07017279722a976a3ac542d530e1be6d8f9838",
+  "notes": "v3.3.36: 修复浅色模式右侧内嵌浏览器白框、浅色卡片发白不透以及右侧 ChatGPT 纯文本代码块文字紧贴左边缘的问题。"
+}
