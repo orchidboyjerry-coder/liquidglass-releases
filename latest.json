@@ -1,6 +1,6 @@
 {
-  "version": "3.3.39",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.39/LiquidGlass.exe",
-  "sha256": "847aae7633528512ccde7d3485b2d51adab3a22b7401159fbea01d4f0ac1d139",
-  "notes": "双主题统一字体排版与深色模式精细化修复：修复 ChatGPT/Codex 右栏表格绿色与琥珀色胶囊在深色下的高对比可读性，以及 Obsidian 深色液态玻璃片段发雾发灰问题"
+  "version": "3.3.40",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.40/LiquidGlass.exe",
+  "sha256": "70913c791dd461ff98ffcdff3b887234ec1943cf2a40e39c968258f910194f24",
+  "notes": "彻底修复 Windows 托盘更新下载超时报错（curl 退出码 28）：增加 --ssl-no-revoke 避开 SChannel 吊销检查卡顿、优先 IPv4 避开 IPv6 死路由、自动 3 轮重试与 20s/120s 超时、保留详细错误原因；同时包含 v3.3.39 全部双主题字体排版与深色模式修复"
 }
