@@ -1,6 +1,7 @@
 {
-  "version": "3.3.40",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.40/LiquidGlass.exe",
-  "sha256": "70913c791dd461ff98ffcdff3b887234ec1943cf2a40e39c968258f910194f24",
-  "notes": "彻底修复 Windows 托盘更新下载超时报错（curl 退出码 28）：增加 --ssl-no-revoke 避开 SChannel 吊销检查卡顿、优先 IPv4 避开 IPv6 死路由、自动 3 轮重试与 20s/120s 超时、保留详细错误原因；同时包含 v3.3.39 全部双主题字体排版与深色模式修复"
+  "version": "3.3.44",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe",
+  "sha256": "95e81fc2475546eb5db53489e22f73f33078d1965ebd2270f8f427a24369c649",
+  "size": 1752064,
+  "notes": "统一版本号，修复 Grok Bot 输入栏、预览和聊天排版，修正 Codex 表格与动态状态分色，解决双页发现循环提前重入，改进主题联动、多库图谱切换及更新恢复。"
 }

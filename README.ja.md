@@ -1,0 +1,121 @@
+<p align="center">
+  <img src="./assets/icon.png" alt="LiquidGlass Logo" width="112" />
+</p>
+
+<h1 align="center">LiquidGlass</h1>
+
+<p align="center">
+  <strong>Codex、Grok Bot、Obsidian、Telegram を同じリキッドグラス風の外観にそろえる Windows 用ツール (<code>v3.3.44</code>)</strong>
+</p>
+
+<p align="center">
+  <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a> · <a href="./README.ja.md"><strong>日本語</strong></a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.pt-BR.md">Português (BR)</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe"><strong>⬇ LiquidGlass.exe をダウンロード</strong></a>
+</p>
+
+> [!NOTE]
+> **プレビューについて**
+> 下の Grok Bot と Codex の画面は、このバージョンの実際のテーマスタイルとサンプル文で描画したものです。
+
+---
+
+## v3.3.44 リリースノート
+
+**LiquidGlass v3.3.44** は 4 つのアプリを透明感のあるリキッドグラス風にそろえ、ライトとダークをまとめて切り替えます。
+
+### 主な変更点
+
+1. **Grok Bot のチャットをすっきり**: 入力欄と返信プレビューを改善し、本文やサイドバーのプレビューに不要な吹き出しが付く問題と、長い文が枠からはみ出す問題を修正しました。
+2. **Codex の表が見やすく**: 表が誤って着色される問題を修正しました。状態が変わると色も更新され、合格・一部合格・不合格がひと目で分かります。
+3. **接続の安定化**: ページ検出ループの早すぎる再入による短時間接続の集中を修正しました。
+4. **テーマ連動の改善**: ライトとダークの連動切り替えと、複数の Obsidian 保管庫間のグラフ切り替えを改善しました。
+5. **更新の信頼性向上**: アプリ、ファイルのプロパティ、更新マニフェストのバージョン番号を統一し、更新失敗後の復旧を改善しました。
+
+### スクリーンショット
+
+<p align="center">
+  <img src="./assets/demo-light.png" alt="ライトモード" width="780" /><br/>
+  <sub><b>ライトモード</b> · 涼しげなシルバーグレーの透明なガラス</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/demo-dark.png" alt="ダークモード" width="780" /><br/>
+  <sub><b>ダークモード</b> · 落ち着いた暗い背景に繊細なガラスの層</sub>
+</p>
+
+
+### 注意事項
+
+- 初回接続時に LiquidGlass が Codex と Grok Bot を再起動することがあります。先に作業を保存してください。
+- トレイメニューは現在、簡体字中国語のみです。
+- このリポジトリはビルド済みのプログラムのみを提供し、ソースコードは含みません。
+
+---
+
+## 機能と使い方
+
+### 1. Codex と内蔵ブラウザ
+
+Codex のメイン画面と内蔵ブラウザに統一したリキッドグラス風スタイルを適用し、背景に Obsidian のグラフを表示します。
+
+### 2. Grok Bot
+
+サイドバー、吹き出し、入力欄、タイトルバーを同じガラス調の配色にします。
+
+### 3. Obsidian
+
+登録済みの保管庫にガラス調の外観スタイルとグラフ連携プラグインを追加します。ノートの内容は変更しません。
+
+### 4. Telegram
+
+同じガラス調の配色の Telegram テーマを作成します。チャット背景はシンプルなままです。
+
+### 5. ライトとダーク
+
+トレイの外観メニューでライト、ダーク、Windows に合わせるのいずれかを選ぶと、各アプリがまとめて切り替わります。
+
+### 6. ワンクリック更新
+
+トレイで更新の確認を選び、承認するとダウンロード、検証、置き換え、再起動を自動で行います。
+
+---
+
+## 操作早見表
+
+| やりたいこと | 操作 |
+| --- | --- |
+| 起動 | `LiquidGlass.exe` をダブルクリックすると、システムトレイに常駐します |
+| 接続状態の確認 | トレイメニューを開きます。● は接続済み、○ は未接続 |
+| ライト・ダークの切り替え | トレイメニュー → 外观（外観） |
+| Telegram テーマファイルの場所 | トレイメニュー → Telegram |
+| 新しいバージョンへの更新 | トレイメニュー → 检查更新（更新の確認） |
+| 終了 | トレイメニュー → 退出（終了） |
+
+---
+
+## インストールと始め方
+
+### 方法 1：ダウンロードしてすぐ使う
+
+1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.44) から `LiquidGlass.exe` をダウンロードします。
+2. 決まったフォルダーに置き、ダブルクリックで起動します。
+3. Codex、Grok Bot、Obsidian、Telegram を開くと、LiquidGlass が自動で接続します。
+
+### 方法 2：利用中の方はワンクリック更新
+
+すでに LiquidGlass を使っている場合は、トレイメニューの 检查更新（更新の確認）を選ぶだけです。
+
+### 最初の 3 ステップ
+
+1. **接続を確認**：トレイメニューを開き、各アプリの前が ● になっているか見ます。
+2. **外観を選ぶ**：外観メニューでライト、ダーク、システム連動を選びます。
+3. **Telegram テーマを適用**：トレイからテーマファイルの場所を開き、Telegram で開いて適用します。
+
+---
+
+## ライセンス
+
+LiquidGlass は MIT ライセンスで公開しています。全文は [LICENSE](./LICENSE) をご覧ください。Codex、Grok Bot、Obsidian、Telegram はそれぞれの所有者の製品であり、本ツールとは提携関係にありません。
