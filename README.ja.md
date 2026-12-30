@@ -5,7 +5,7 @@
 <h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Codex、Grok Bot、Obsidian、Telegram を同じリキッドグラス風の外観にそろえる Windows 用ツール (<code>v3.3.48</code>)</strong><br/>
+  <strong>Codex、Grok Bot、Obsidian、Telegram を同じリキッドグラス風の外観にそろえる Windows 用ツール (<code>v3.3.49</code>)</strong><br/>
   作者 <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ LiguidGlass.exe をダウンロード</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ LiguidGlass.exe をダウンロード</strong></a> ·
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49">リリースページ v3.3.49</a>
 </p>
 
 > [!IMPORTANT]
@@ -24,9 +25,27 @@
 >
 > 新条件は本ライセンスで新たに公開される内容に適用されます。公開済みの v3.3.48 には引き続き[従来の MIT ライセンス](./notices/MIT-LiquidGlass.txt)が適用され、既存の権利は変わりません。
 
-## v3.3.48 リリースノート
+## v3.3.49 の変更点
+
+- **グラフの描画負荷を軽減。** Codex のメイン画面と右側のビューアで、キャンバスの位置がそろい、ノードが強調表示されていないときに、グラフのレイヤー全体をコピーする回数を減らしました。
+- **左右の表示位置を同期。** 両画面で同じノード座標を共有し、重複する通知を減らしました。グラフが動いた後、初めてポインターを右側のビューアに移すと、ノードが以前の位置に戻ることがある問題を修正しました。
+- **見た目と操作はそのまま。** ノード、接続線、ホバー時の強調表示、ドラッグ、ライト・ダーク・システム連動の各モードを維持しました。検証環境では比較画像 72 枚がすべて一致しました。実際の動作は端末や負荷によって異なります。
+
+<details>
+<summary>v3.3.49 のダウンロードファイルを確認</summary>
+
+- [このバージョンをダウンロード · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/LiguidGlass.exe) · 2,718,208 バイト
+- SHA-256 `2EDB52D40D14E62DA2C94E7BB7864AC63ADCFF9CAC56A5FCC07C4A976553DFEC`
+- [更新マニフェスト](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/latest.json)
+
+</details>
+
+<details>
+<summary>v3.3.48 リリースノート</summary>
 
 トレイから 4 アプリをまとめて起動するか、名前を選んで個別に開けます。Microsoft Store 版 Codex の起動と Grok Bot の接続競合の誤判定を修正しました。Obsidian は保管庫の選択前でも起動でき、Telegram はウィンドウ枠とチャットテーマの状態を別々に表示します。
+
+</details>
 
 <details>
 <summary>v3.3.44 リリースノート</summary>
@@ -111,7 +130,7 @@ Codex のメイン画面と内蔵ブラウザに統一したリキッドグラ�
 
 ### 方法 1：ダウンロードしてすぐ使う
 
-1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48) から `LiguidGlass.exe` をダウンロードします。
+1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49) から `LiguidGlass.exe` をダウンロードします。
 2. 決まったフォルダーに置き、ダブルクリックで起動します。
 3. 接続するアプリを選択し、信頼できる Obsidian 保管庫だけを許可します。Telegram でチャットテーマを適用してから確認してください。
 

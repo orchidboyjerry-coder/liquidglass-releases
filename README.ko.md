@@ -5,7 +5,7 @@
 <h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Codex, Grok Bot, Obsidian, Telegram에 같은 리퀴드 글래스 외관을 입혀 주는 Windows 도구 (<code>v3.3.48</code>)</strong><br/>
+  <strong>Codex, Grok Bot, Obsidian, Telegram에 같은 리퀴드 글래스 외관을 입혀 주는 Windows 도구 (<code>v3.3.49</code>)</strong><br/>
   제작자 <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ LiguidGlass.exe 다운로드</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ LiguidGlass.exe 다운로드</strong></a> ·
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49">릴리스 페이지 v3.3.49</a>
 </p>
 
 > [!IMPORTANT]
@@ -24,9 +25,27 @@
 >
 > 새 조건은 이 라이선스로 새롭게 배포되는 자료에 적용됩니다. 이미 배포된 v3.3.48에는 [기존 MIT 라이선스](./notices/MIT-LiquidGlass.txt)가 유지되며 이전에 부여된 권리는 그대로입니다.
 
-## v3.3.48 릴리스 노트
+## v3.3.49 주요 변경 사항
+
+- **그래프 렌더링 부하를 줄였습니다.** Codex 기본 화면과 오른쪽 뷰어의 캔버스가 정렬되고 강조된 노드가 없을 때 그래프 레이어 전체를 복사하는 횟수를 줄였습니다.
+- **두 화면의 노드 위치를 일치시켰습니다.** 양쪽에서 같은 좌표를 사용해 중복 알림을 줄였습니다. 그래프가 움직인 뒤 포인터를 오른쪽 뷰어로 처음 옮기면 노드가 이전 위치로 돌아가던 문제를 수정했습니다.
+- **기존 디자인과 조작 방식을 유지했습니다.** 노드, 연결선, 마우스를 올렸을 때의 강조 표시, 드래그, 라이트·다크·시스템 설정 연동 모드는 그대로입니다. 격리 테스트에서 비교 이미지 72장이 모두 일치했습니다. 실제 성능은 기기와 작업 부하에 따라 달라집니다.
+
+<details>
+<summary>v3.3.49 다운로드 파일 확인</summary>
+
+- [이 버전 다운로드 · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/LiguidGlass.exe) · 2,718,208 바이트
+- SHA-256 `2EDB52D40D14E62DA2C94E7BB7864AC63ADCFF9CAC56A5FCC07C4A976553DFEC`
+- [업데이트 매니페스트](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/latest.json)
+
+</details>
+
+<details>
+<summary>v3.3.48 릴리스 노트</summary>
 
 트레이에서 네 앱을 한 번에 열거나 이름을 눌러 원하는 앱으로 전환할 수 있습니다. Microsoft Store 버전 Codex의 실행 문제와 Grok Bot의 연결 충돌 오판을 수정했습니다. Obsidian은 보관함을 고르기 전에 열 수 있고, Telegram은 창 테두리와 채팅 테마의 상태를 따로 표시합니다.
+
+</details>
 
 <details>
 <summary>v3.3.44 릴리스 노트</summary>
@@ -111,7 +130,7 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 ### 방법 1: 내려받아 바로 실행
 
-1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48)에서 `LiguidGlass.exe`를 내려받습니다.
+1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49)에서 `LiguidGlass.exe`를 내려받습니다.
 2. 고정된 폴더에 넣고 두 번 클릭해 실행합니다.
 3. 연결할 앱을 선택하고 신뢰하는 Obsidian 보관함만 허용하세요. Telegram에서 채팅 테마를 적용한 뒤 확인하세요.
 

@@ -5,7 +5,7 @@
 <h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>A small Windows tool that gives Codex, Grok Bot, Obsidian and Telegram one shared liquid glass look (<code>v3.3.48</code>)</strong><br/>
+  <strong>A small Windows tool that gives Codex, Grok Bot, Obsidian and Telegram one shared liquid glass look (<code>v3.3.49</code>)</strong><br/>
   Author <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Download LiguidGlass.exe</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Download LiguidGlass.exe</strong></a> ·
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49">Release page v3.3.49</a>
 </p>
 
 > [!IMPORTANT]
@@ -24,9 +25,27 @@
 >
 > These terms cover new material released under this license. The published v3.3.48 retains its [original MIT license](./notices/MIT-LiquidGlass.txt). Prior grants remain in effect.
 
-## v3.3.48 Release Notes
+## What’s new in v3.3.49
+
+- **Less work per frame.** The Codex main window and right-hand viewer make fewer copies of the entire graph layer when the canvases align and no node is highlighted.
+- **Consistent node positions.** Both panes share one set of coordinates, reducing duplicate updates. Nodes no longer jump back to an earlier position when you first move the pointer into the viewer after the graph moves.
+- **Same look and controls.** Nodes, links, hover highlights, dragging, and light, dark and system modes are unchanged. All 72 reference images matched in isolated tests. Performance varies by device and workload.
+
+<details>
+<summary>Verify the v3.3.49 download</summary>
+
+- [Download this version · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/LiguidGlass.exe) · 2,718,208 bytes
+- SHA-256 `2EDB52D40D14E62DA2C94E7BB7864AC63ADCFF9CAC56A5FCC07C4A976553DFEC`
+- [Update manifest](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/latest.json)
+
+</details>
+
+<details>
+<summary>v3.3.48 Release Notes</summary>
 
 Open all four apps from the tray or switch to one by name. This release fixes Microsoft Store launch detection for Codex and a false connection conflict in Grok Bot. Obsidian can open before you select a vault. Telegram now shows separate status messages for the window frame and chat theme.
+
+</details>
 
 <details>
 <summary>v3.3.44 Release Notes</summary>
@@ -111,7 +130,7 @@ Choose Check for updates in the tray. After you confirm, it downloads, verifies,
 
 ### Option 1: Download and run
 
-1. Download `LiguidGlass.exe` from [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48).
+1. Download `LiguidGlass.exe` from [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49).
 2. Put it in a permanent folder and double-click it.
 3. Choose the apps you want to connect and authorize only trusted Obsidian vaults. Apply the chat theme in Telegram before confirming it.
 

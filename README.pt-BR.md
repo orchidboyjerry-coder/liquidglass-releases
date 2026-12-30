@@ -5,7 +5,7 @@
 <h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Uma pequena ferramenta para Windows que dá ao Codex, Grok Bot, Obsidian e Telegram o mesmo visual de vidro líquido (<code>v3.3.48</code>)</strong><br/>
+  <strong>Uma pequena ferramenta para Windows que dá ao Codex, Grok Bot, Obsidian e Telegram o mesmo visual de vidro líquido (<code>v3.3.49</code>)</strong><br/>
   Autor <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Baixar LiguidGlass.exe</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Baixar LiguidGlass.exe</strong></a> ·
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49">Página da versão v3.3.49</a>
 </p>
 
 > [!IMPORTANT]
@@ -24,9 +25,27 @@
 >
 > Estas condições se aplicam ao novo material publicado sob esta licença. A versão v3.3.48 mantém a [licença MIT original](./notices/MIT-LiquidGlass.txt). Os direitos já concedidos continuam válidos.
 
-## Notas da versão v3.3.48
+## Novidades da versão v3.3.49
+
+- **Menos trabalho para desenhar o grafo.** Quando as áreas de desenho da janela principal do Codex e do visualizador à direita estão alinhadas e nenhum nó está destacado, o aplicativo faz menos cópias da camada inteira do grafo animado.
+- **Posições sincronizadas.** Os dois painéis compartilham as coordenadas dos nós, o que reduz as notificações duplicadas. Corrigimos um problema que fazia os nós voltarem à posição anterior quando o ponteiro entrava pela primeira vez no visualizador após o movimento do grafo.
+- **Mesmo visual e mesmos controles.** Mantivemos os nós, as conexões, o destaque ao passar o ponteiro, o arraste e os modos claro, escuro e do sistema. Nos testes isolados, as 72 imagens comparadas coincidiram com as referências. O desempenho varia conforme o dispositivo e a carga de trabalho.
+
+<details>
+<summary>Verificar o download da v3.3.49</summary>
+
+- [Baixar esta versão · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/LiguidGlass.exe) · 2.718.208 bytes
+- SHA-256 `2EDB52D40D14E62DA2C94E7BB7864AC63ADCFF9CAC56A5FCC07C4A976553DFEC`
+- [Manifesto de atualização](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/latest.json)
+
+</details>
+
+<details>
+<summary>Notas da versão v3.3.48</summary>
 
 Abra os quatro aplicativos pela bandeja do sistema ou escolha um pelo nome. Esta versão corrige a inicialização do Codex instalado pela Microsoft Store e um falso alerta de conflito no Grok Bot. O Obsidian pode abrir antes da seleção do cofre. O Telegram mostra separadamente o estado da moldura da janela e o do tema das conversas.
+
+</details>
 
 <details>
 <summary>Notas da versão v3.3.44</summary>
@@ -111,7 +130,7 @@ Escolha Verificar atualizações na bandeja. Após confirmar, ele baixa, verific
 
 ### Opção 1: baixar e executar
 
-1. Baixe `LiguidGlass.exe` em [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48).
+1. Baixe `LiguidGlass.exe` em [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49).
 2. Coloque-o em uma pasta fixa e clique duas vezes.
 3. Selecione os aplicativos e autorize apenas os cofres do Obsidian em que confia. Aplique o tema no Telegram antes de confirmar.
 
