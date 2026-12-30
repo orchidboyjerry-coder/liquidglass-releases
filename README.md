@@ -1,121 +1,98 @@
 <p align="center">
-  <img src="./assets/icon.png" alt="LiquidGlass Logo" width="112" />
+  <img src="./assets/icon.png" width="112" height="112" alt="LiquidGlass 紫色碎晶蝴蝶" />
 </p>
 
 <h1 align="center">LiquidGlass</h1>
 
 <p align="center">
-  <strong>给 Codex、Grok Bot、Obsidian 和 Telegram 换上同一套液态玻璃外观的 Windows 小工具 (<code>v3.3.44</code>)</strong>
+  <strong>Windows x64 · v3.3.48 正式版</strong><br/>
+  作者 <a href="https://github.com/orchidboyjerry-coder"><strong>Jerry</strong></a> · 2026 年 12 月 30 日
+</p>
+
+<p align="center">
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>下载最新版 LiguidGlass.exe</strong></a> ·
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48">本版发行页</a> ·
+  <a href="#首次使用">首次使用</a> ·
+  <a href="#使用声明">使用声明</a>
 </p>
 
 <p align="center">
   <a href="./README.md"><strong>简体中文</strong></a> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.pt-BR.md">Português (BR)</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe"><strong>⬇ 下载 LiquidGlass.exe</strong></a>
-</p>
+**一个紫色蝴蝶托盘，管理 Codex、Obsidian、Grok Bot 和 Telegram。** 一键打开已安装的应用，切换浅色、深色或跟随 Windows，还能把 Obsidian 的关系图谱带到 Codex 主界面和右侧阅览器。
 
-> [!NOTE]
-> **效果展示**
-> 下面的 Grok Bot 和 Codex 画面是用本版真实主题样式渲染的演示画面，内容为示例文字。
+> **已经在用 LiquidGlass？** 右击托盘中的紫色蝴蝶，选择「检查更新」。看完更新说明再确认，支持直升的旧版无需逐个安装中间版本。新用户请保留文件名 `LiguidGlass.exe`，第三个字母是 **g**。
 
----
+## v3.3.48 更新了什么
 
-## v3.3.44 版本说明
+- **从托盘直接打开软件。** 点「一键打开全部软件」即可打开尚未运行的客户端。只想切到某个窗口时，点对应的软件名。美化暂时连不上时，也会尽量沿用原账户正常打开。
+- **Codex** 修复微软商店版已安装却找不到启动入口的问题，保留原账户资料目录和启动参数。
+- **Obsidian** 尚未选库也能先打开客户端。打开知识库后，接入窗口会自动刷新可选列表。
+- **Grok Bot** 修复常用快捷方式带正确端口却被误报为连接冲突的问题。
+- **Telegram** 支持复制主题路径并打开设置，分开显示主题文件、原生窗框和聊天主题的状态。
+- **延迟接入可继续恢复。** 在同一次托盘运行期间，已授权的启动或连接请求遇到资料暂时不可读时，会降低重试频率，等资料恢复后继续。撤销授权或账户发生变化时，需要重新核对。
 
-**LiquidGlass v3.3.44** —— 四款软件统一成同一套清透的液态玻璃风格，浅色和深色一起切换。
+## 四款软件的视觉效果
 
-### 本版亮点
-
-1. **Grok Bot 聊天更干净**: 优化输入栏和回复预览，修好聊天正文和侧栏预览被误套气泡、长文字冲出边框的问题。
-2. **Codex 表格更好认**: 修好表格被误染色的问题，状态结论变化后颜色会跟着更新，通过、部分通过和未通过一眼分清。
-3. **连接更稳**: 修好双页发现循环提前重入造成的密集短连接。
-4. **主题联动更顺**: 改进浅色和深色的联动切换，以及 Obsidian 多个知识库之间的图谱切换。
-5. **更新更可靠**: 统一了程序、文件属性和更新清单里的版本号，并改进更新失败后的恢复。
-
-### 效果截图
-
-<p align="center">
-  <img src="./assets/demo-light.png" alt="浅色模式" width="780" /><br/>
-  <sub><b>浅色模式</b> · 冷调银灰的通透玻璃质感</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/demo-dark.png" alt="深色模式" width="780" /><br/>
-  <sub><b>深色模式</b> · 沉稳深色底上的细腻玻璃层次</sub>
-</p>
-
-
-### 说明
-
-- 首次连接时，LiquidGlass 可能会重新启动 Codex 和 Grok Bot，请先保存手头的工作。
-- 托盘菜单目前只有简体中文。
-- 本仓库只提供编译好的程序，不包含源代码。
-
----
-
-## 功能详解与操作指南
-
-### 1. Codex 与内嵌浏览器
-
-为 Codex 主界面和右侧内嵌浏览器套上统一的液态玻璃样式，背景里会显示 Obsidian 关系图谱。
-
-### 2. Grok Bot
-
-侧栏、聊天气泡、输入栏和标题栏都换成同一套玻璃配色。
-
-### 3. Obsidian
-
-自动为已登记的知识库加上玻璃外观样式和配套的图谱桥接插件，不改动你的笔记内容。
-
-### 4. Telegram
-
-生成配套的 Telegram 主题文件，把界面换成同一套玻璃配色，聊天背景保持素净。
-
-### 5. 浅色与深色
-
-在托盘的「外观」里选择浅色、深色或跟随 Windows 系统，各款软件一起切换。
-
-### 6. 一键更新
-
-托盘里点「检查更新」，确认后自动下载、校验、替换并重新启动。
-
----
-
-## 常用操作速查表
-
-| 想做什么 | 怎么操作 |
+| 应用 | 能看到什么 |
 | --- | --- |
-| 启动 | 双击 `LiquidGlass.exe`，它会待在系统托盘里 |
-| 查看连接状态 | 打开托盘菜单，● 表示已连接，○ 表示未连接 |
-| 切换浅色或深色 | 托盘菜单 → 外观 |
-| 找到 Telegram 主题文件 | 托盘菜单 → Telegram（点击定位主题文件） |
-| 升级到新版本 | 托盘菜单 → 检查更新 |
-| 关闭 | 托盘菜单 → 退出 |
+| **Codex** | 半透明侧栏、对话区和右侧内嵌阅览器。表格保留细分隔线，通过、部分通过和失败用绿、琥珀、红三色区分。 |
+| **Obsidian** | 玻璃质感的工作区与侧栏，保留原生关系图谱的节点、连线和运动。可按知识库选择是否接入。 |
+| **Grok Bot** | 标题栏、会话列表、输入区与聊天气泡采用统一配色。长文自动折行，宽代码块可横向滚动。 |
+| **Telegram Desktop** | 窗框与聊天主题分别处理。窗框呈现玻璃层次，聊天区使用配套的实底配色，方便阅读。 |
 
----
+### 哪些效果会联动
 
-## 安装与首次上手
+**四款应用的外观**　从「外观」选择浅色、深色或跟随系统。已接入的界面随之切换。Telegram 会同步窗框和主题文件，聊天区以客户端实际应用为准。
 
-### 方式一：下载即用
+**Obsidian ↔ Codex**　打开已授权知识库的关系图谱，伴侣插件连接后，Codex 背景可显示同一组节点和连线。在 Codex 图谱上悬停或拖动节点，Obsidian 中的对应节点也会响应。
 
-1. 从 [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.44) 下载 `LiquidGlass.exe`。
-2. 把它放进一个固定的文件夹，双击运行。
-3. 打开 Codex、Grok Bot、Obsidian 或 Telegram，LiquidGlass 会自动连接。
+**Codex 主界面 ↔ 右侧阅览器**　支持图谱的内嵌页面与主界面共享图谱位置和悬停高亮，连线可跨左右两栏延续。Grok Bot 和 Telegram 只联动外观，不显示知识库图谱。
 
-### 方式二：已安装用户一键更新
+> 图谱可能显示笔记名称。录屏或分享窗口前，请先检查画面中的内容。
 
-已经在用 LiquidGlass 的话，直接在托盘菜单里点「检查更新」即可。
+### 浅色与深色预览
 
-### 首次上手 3 步走
+以下沿用项目已有的 Codex 与 Grok Bot 主题示例，画面使用示例文字。
 
-1. **确认连接**：打开托盘菜单，看各软件前面是不是 ●。
-2. **选好外观**：在「外观」里选浅色、深色或跟随系统。
-3. **应用 Telegram 主题**：在托盘里定位主题文件，再用 Telegram 打开并应用。
+<p align="center">
+  <img src="./assets/demo-light.png" alt="浅色主题示例，冷调蓝绿与透明玻璃层次" width="780" /><br/>
+  <sub>浅色 · 冷调蓝绿与通透玻璃</sub>
+</p>
 
----
+<p align="center">
+  <img src="./assets/demo-dark.png" alt="深色主题示例，黑曜石底色与分层面板" width="780" /><br/>
+  <sub>深色 · 黑曜石底色与分层面板</sub>
+</p>
 
-## 许可说明
+## 首次使用
 
-LiquidGlass 以 MIT 许可证发布，完整条款见 [LICENSE](./LICENSE)。Codex、Grok Bot、Obsidian 和 Telegram 是各自所有者的产品，本工具与它们没有隶属关系。
+1. 下载 [LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe)，放在一个固定、可写的文件夹中，双击运行。四款客户端需自行安装。
+2. 在统一接入窗口选择应用，只勾选你信任的 Obsidian 知识库。按需选择同时打开应用，点击「一键打开并美化」或「保存并接入」。
+3. 右击紫色蝴蝶查看每款应用的状态。需要调整时进入「管理接入」。如需开机登录后自动运行管理器，勾选「登录时启动 LiquidGlass」。
+
+| 遇到的提示 | 怎么做 |
+| --- | --- |
+| Codex 或 Grok Bot 等待接入 | 两款软件使用本机回环调试连接。仅在可信电脑上授权。按提示准备重开，先保存工作，等显示「已准备好」再正常退出相应客户端，保持 LiquidGlass 运行。 |
+| Obsidian 等待样式确认 | 在已授权的库中按需允许社区插件、启用伴侣和样式片段，打开关系图谱。 |
+| Telegram 窗框已生效，聊天区没有变化 | 进入「管理接入」→「复制并打开设置」，在 Telegram 的聊天背景设置中从文件选择，粘贴路径并应用。实际生效后再点「我已在客户端应用」。请勿把文件发送到聊天。 |
+
+同一安装、账户和可信入口保持有效时，通常无需重复授权。客户端更新后若从原生入口打开却没有建立连接，请保存工作、正常退出客户端，再从紫色蝴蝶打开。
+
+<details>
+<summary>核对 v3.3.48 下载文件</summary>
+
+- [下载指定版本 LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.48/LiguidGlass.exe) · 2,715,136 字节
+- SHA-256 `006CED0D0AD9295B23FEACEF3CE70FD2860FBED6CE97984D4BECE209F99A2FB6`
+- [官方自动更新清单](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/latest.json)
+
+</details>
+
+## 使用声明
+
+> **作者 Jerry 敬请用户勿作商业用途。** 本项目供个人免费使用。请勿商用、付费转售或捆绑进收费服务。未经授权，请勿使用 Jerry 的名义或紫色蝴蝶 Logo 暗示官方合作、授权或背书。
+
+上述非商用请求表达作者意愿。v3.3.48 随附的 [MIT 许可证](./LICENSE) 允许商业使用，现有许可条款保持有效。
+
+LiquidGlass 是独立的第三方工具，与 Codex、Obsidian、Grok Bot 和 Telegram 的开发方没有隶属关系。本仓库提供 Windows 发行文件和使用说明。
