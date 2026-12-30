@@ -1,21 +1,104 @@
-MIT License
+BigBBoy 个人免费使用许可协议
+BigBBoy Personal Non-Commercial License 1.0
 
-Copyright (c) 2026 Liquid Glass Suite Contributors
+品牌 BigBBoy
+作者 oRCHIDBOY92JERRy
+生效日期 2026-12-30
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+仅限本人免费用于个人非商业目的。严禁任何形式的商业用途。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. 适用范围
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+本协议适用于 BigBBoy 权利人有权许可、并依本协议发布的软件及随附材料。
+本仓库自本次许可变更起发布的新增内容和后续版本，除另有标明外，均适用
+本协议。权利人保留未明确授予的权利。本协议为专有软件许可。
+
+2. 允许的使用
+
+仅授予自然人本人一项免费、非独占、不可转让、不可再许可的使用权。
+你可以在本人使用的设备上下载、安装、运行和更新软件，并为本人使用
+保留必要的备份。所有使用必须仅限个人非商业目的。
+
+3. 禁止商用
+
+严禁任何直接或间接商业用途。即使不单独收取软件费用、免费提供服务、
+未取得收入或尚未盈利，也不得将软件用于商业活动。禁止的用途包括但不限于
+
+- 企业、机构或团队部署，以及为雇主、客户或经营业务使用软件。
+- 出售、出租、收费分发、代装收费、付费支持、商业授权或转售。
+- 将软件或其任何部分集成、捆绑或预装到商业产品、服务或设备。
+- 用于接单、商业交付、广告推广、获客、引流、会员权益或其他营利活动。
+
+本协议不授予向他人分发、重新打包、发布衍生版本或代表组织使用的权利。
+可以分享官方项目和下载页面的链接。
+
+4. 既有授权及第三方材料
+
+本协议不撤销或限制此前已授予的许可。以 MIT 许可证发布的 BigBBoy
+Liquid Glass v3.3.48 及其他已按 MIT 授权的材料仍适用原条款。原许可
+全文及版权声明保存在 notices/MIT-LiquidGlass.txt 中。第三方组件和
+另行许可的材料遵循各自条款。本协议不限制适用法律不可排除的权利或
+托管平台条款独立授予的权利。
+
+5. 免责声明
+
+在适用法律允许的范围内，软件按现状提供，权利人不提供任何明示或默示
+担保，也不对使用或无法使用本软件所造成的损失承担责任。
+
+---
+
+BigBBoy Personal Non-Commercial License 1.0
+Author oRCHIDBOY92JERRy
+Effective 2026-12-30
+
+Free for individual, personal use only. All commercial use is prohibited.
+
+1. Scope
+
+This proprietary license covers software and accompanying materials that
+the BigBBoy rights holders have authority to license and distribute under
+these terms. Unless otherwise stated, this license applies to new material
+and future versions published in this repository from the commit introducing
+this license. All rights not expressly granted are reserved.
+
+2. Permission
+
+Only a natural person receives a free, non-exclusive, non-transferable,
+non-sublicensable license to download, install, run and update the software
+on devices they use and to keep necessary personal backups. All use must
+be solely for the individual's own personal, non-commercial purposes.
+
+3. No commercial use
+
+All direct and indirect commercial use is prohibited. This applies even
+when the software is supplied at no separate charge, the service is free,
+or the activity has not generated revenue or profit. Prohibited uses include
+
+- Deployment by companies, institutions or teams, and use for an employer,
+  a client or a business.
+- Sales, rental, paid distribution, paid installation or support, commercial
+  licensing and resale.
+- Integration, bundling or preinstallation of any part of the software in
+  commercial products, services or devices.
+- Freelance or client work, commercial deliverables, advertising, promotion,
+  lead generation, traffic acquisition, membership benefits or monetization.
+
+This license grants no right to redistribute, repackage, publish derivative
+versions or use the software on behalf of an organization. Links to official
+project and download pages may be shared.
+
+4. Prior grants and third-party materials
+
+This license does not revoke or restrict prior grants. BigBBoy Liquid Glass
+v3.3.48 as released under MIT and any other material previously licensed under
+MIT remain subject to their original terms. The original license and copyright
+notice are preserved in notices/MIT-LiquidGlass.txt. Third-party components
+and separately licensed materials retain their own terms. This license does
+not limit rights that cannot be excluded by law or rights independently
+granted by the hosting platform's terms.
+
+5. Disclaimer
+
+To the extent permitted by applicable law, the software is provided as is,
+without express or implied warranties. The rights holders are not liable
+for losses arising from the use of or inability to use the software.

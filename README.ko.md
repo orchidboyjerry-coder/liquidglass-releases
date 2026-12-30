@@ -18,9 +18,11 @@
 </p>
 
 > [!IMPORTANT]
-> **제작자 요청 · 개인용 무료, 상업적 사용 금지**
+> **BigBBoy · 개인 용도로만 무료이며 모든 상업적 이용을 금지합니다.**
 >
-> 유료 재판매와 유료 서비스에 포함하는 행위는 삼가 주세요. v3.3.48의 [MIT 라이선스](./LICENSE)는 상업적 사용을 허용하며 기존 조건은 그대로 유지됩니다.
+> [개인용 라이선스](./LICENSE)는 기업 내부 사용, 유료 서비스, 상업 제품과의 묶음 제공 및 재판매를 포함하여 직간접적인 상업적 이용을 금지합니다.
+>
+> 새 조건은 이 라이선스로 새롭게 배포되는 자료에 적용됩니다. 이미 배포된 v3.3.48에는 [기존 MIT 라이선스](./notices/MIT-LiquidGlass.txt)가 유지되며 이전에 부여된 권리는 그대로입니다.
 
 ## v3.3.48 릴리스 노트
 
@@ -127,4 +129,6 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 ## 라이선스
 
-BigBBoy Liquid Glass는 MIT 라이선스로 배포됩니다. 전체 내용은 [LICENSE](./LICENSE)를 참고하세요. Codex, Grok Bot, Obsidian, Telegram은 각 소유자의 제품이며 이 도구와 제휴 관계가 없습니다.
+[BigBBoy Personal Non-Commercial License 1.0](./LICENSE)
+
+Codex, Grok Bot, Obsidian, Telegram은 각 소유자의 제품이며 이 도구와 제휴 관계가 없습니다.

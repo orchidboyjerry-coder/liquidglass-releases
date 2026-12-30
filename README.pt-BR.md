@@ -18,9 +18,11 @@
 </p>
 
 > [!IMPORTANT]
-> **Pedido do autor · Somente para uso pessoal**
+> **BigBBoy · Gratuito apenas para uso pessoal. É proibido qualquer uso comercial.**
 >
-> Evite o uso comercial, a revenda e a distribuição com serviços pagos. A [licença MIT](./LICENSE) da versão v3.3.48 permite o uso comercial e continua em vigor sem alterações.
+> A [licença](./LICENSE) proíbe o uso comercial direto ou indireto, incluindo uso interno em empresas, serviços pagos, inclusão em pacotes comerciais e revenda.
+>
+> Estas condições se aplicam ao novo material publicado sob esta licença. A versão v3.3.48 mantém a [licença MIT original](./notices/MIT-LiquidGlass.txt). Os direitos já concedidos continuam válidos.
 
 ## Notas da versão v3.3.48
 
@@ -127,4 +129,6 @@ Se você já usa o BigBBoy Liquid Glass, basta escolher 检查更新 (Verificar 
 
 ## Licença
 
-O BigBBoy Liquid Glass é distribuído sob a licença MIT. Veja os termos completos em [LICENSE](./LICENSE). Codex, Grok Bot, Obsidian e Telegram pertencem aos seus respectivos donos, e esta ferramenta não é afiliada a eles.
+[BigBBoy Personal Non-Commercial License 1.0](./LICENSE)
+
+Codex, Grok Bot, Obsidian e Telegram pertencem aos seus respectivos donos, e esta ferramenta não é afiliada a eles.

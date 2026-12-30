@@ -21,9 +21,11 @@
 </p>
 
 > [!IMPORTANT]
-> **作者声明 · 个人免费使用，禁止商用**
+> **BigBBoy 系列新许可 · 仅限个人免费使用，严禁任何形式的商业用途**
 >
-> 请勿将本软件用于商业用途、付费转售或捆绑进收费服务。此为作者的使用请求。v3.3.48 随附的 [MIT 许可证](./LICENSE) 允许商业使用，许可条款保持有效。
+> [个人免费使用许可协议](./LICENSE) 禁止直接或间接商用，包括企业内部使用、付费服务、商业捆绑与转售。
+>
+> 本仓库自许可变更起按新协议发布的内容适用新条款。已发布的 v3.3.48 仍适用[原 MIT 许可证](./notices/MIT-LiquidGlass.txt)，此前授予的权利不变。
 
 **一个紫色蝴蝶托盘，管理 Codex、Obsidian、Grok Bot 和 Telegram。** 一键打开已安装的应用，切换浅色、深色或跟随 Windows，还能把 Obsidian 的关系图谱带到 Codex 主界面和右侧阅览器。
 
@@ -95,6 +97,8 @@
 </details>
 
 ## 使用声明
+
+[BigBBoy 个人免费使用许可协议 1.0](./LICENSE) · [v3.3.48 原许可及版权声明](./notices/MIT-LiquidGlass.txt)
 
 **品牌与署名**　BigBBoy 是系列品牌，本软件由 oRCHIDBOY92JERRy 署名发布。未经授权，请勿以 BigBBoy、oRCHIDBOY92JERRy 或紫色蝴蝶 Logo 暗示官方合作、授权或背书。
 
