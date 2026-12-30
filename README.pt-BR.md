@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./assets/icon.png" alt="LiquidGlass Logo" width="112" />
+  <img src="./assets/icon.png" alt="BigBBoy Liquid Glass Logo" width="112" />
 </p>
 
-<h1 align="center">LiquidGlass</h1>
+<h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Uma pequena ferramenta para Windows que dá ao Codex, Grok Bot, Obsidian e Telegram o mesmo visual de vidro líquido (<code>v3.3.44</code>)</strong>
+  <strong>Uma pequena ferramenta para Windows que dá ao Codex, Grok Bot, Obsidian e Telegram o mesmo visual de vidro líquido (<code>v3.3.48</code>)</strong><br/>
+  Autor <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
 <p align="center">
@@ -13,18 +14,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe"><strong>⬇ Baixar LiquidGlass.exe</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Baixar LiguidGlass.exe</strong></a>
 </p>
 
-> [!NOTE]
-> **Sobre as prévias**
-> As prévias do Grok Bot e do Codex abaixo foram renderizadas com os estilos reais desta versão e texto de exemplo.
+> [!IMPORTANT]
+> **Pedido do autor · Somente para uso pessoal**
+>
+> Evite o uso comercial, a revenda e a distribuição com serviços pagos. A [licença MIT](./LICENSE) da versão v3.3.48 permite o uso comercial e continua em vigor sem alterações.
 
----
+## Notas da versão v3.3.48
 
-## Notas da versão v3.3.44
+Abra os quatro aplicativos pela bandeja do sistema ou escolha um pelo nome. Esta versão corrige a inicialização do Codex instalado pela Microsoft Store e um falso alerta de conflito no Grok Bot. O Obsidian pode abrir antes da seleção do cofre. O Telegram mostra separadamente o estado da moldura da janela e o do tema das conversas.
 
-**LiquidGlass v3.3.44** reúne quatro aplicativos em um único estilo de vidro líquido, com modos claro e escuro que mudam juntos.
+<details>
+<summary>Notas da versão v3.3.44</summary>
+
+**BigBBoy Liquid Glass v3.3.44** reúne quatro aplicativos em um único estilo de vidro líquido, com modos claro e escuro que mudam juntos.
 
 ### Destaques
 
@@ -34,7 +39,11 @@
 4. **Sincronização de tema mais suave**: Melhoramos a troca conjunta entre claro e escuro e a troca de grafo entre vários cofres do Obsidian.
 5. **Atualizações mais confiáveis**: Unificamos o número da versão no aplicativo, nas propriedades do arquivo e no manifesto, e melhoramos a recuperação após falhas.
 
+</details>
+
 ### Capturas de tela
+
+As prévias do Grok Bot e do Codex abaixo foram renderizadas com os estilos reais da versão v3.3.44 e texto de exemplo.
 
 <p align="center">
   <img src="./assets/demo-light.png" alt="Modo claro" width="780" /><br/>
@@ -49,7 +58,7 @@
 
 ### Observações
 
-- Na primeira conexão, o LiquidGlass pode reiniciar o Codex e o Grok Bot, então salve seu trabalho antes.
+- Na primeira conexão, o BigBBoy Liquid Glass pode reiniciar o Codex e o Grok Bot, então salve seu trabalho antes.
 - O menu da bandeja está disponível apenas em chinês simplificado por enquanto.
 - Este repositório oferece apenas o programa compilado e não contém código-fonte.
 
@@ -67,7 +76,7 @@ Muda a barra lateral, os balões, a barra de entrada e a barra de título para a
 
 ### 3. Obsidian
 
-Adiciona os estilos de vidro e um plugin complementar de ponte do grafo aos cofres registrados, sem alterar suas notas.
+Adiciona os estilos de vidro e um plugin complementar de ponte do grafo aos cofres autorizados, sem alterar suas notas.
 
 ### 4. Telegram
 
@@ -87,7 +96,7 @@ Escolha Verificar atualizações na bandeja. Após confirmar, ele baixa, verific
 
 | Objetivo | Como fazer |
 | --- | --- |
-| Iniciar | Clique duas vezes em `LiquidGlass.exe`; ele fica na bandeja do sistema |
+| Iniciar | Clique duas vezes em `LiguidGlass.exe`; ele fica na bandeja do sistema |
 | Ver o status da conexão | Abra o menu da bandeja: ● conectado, ○ desconectado |
 | Alternar entre claro e escuro | Menu da bandeja → 外观 (Aparência) |
 | Encontrar o tema do Telegram | Menu da bandeja → Telegram |
@@ -100,13 +109,13 @@ Escolha Verificar atualizações na bandeja. Após confirmar, ele baixa, verific
 
 ### Opção 1: baixar e executar
 
-1. Baixe `LiquidGlass.exe` em [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.44).
+1. Baixe `LiguidGlass.exe` em [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48).
 2. Coloque-o em uma pasta fixa e clique duas vezes.
-3. Abra o Codex, Grok Bot, Obsidian ou Telegram, e o LiquidGlass se conecta automaticamente.
+3. Selecione os aplicativos e autorize apenas os cofres do Obsidian em que confia. Aplique o tema no Telegram antes de confirmar.
 
 ### Opção 2: atualização com um clique para quem já usa
 
-Se você já usa o LiquidGlass, basta escolher 检查更新 (Verificar atualizações) no menu da bandeja.
+Se você já usa o BigBBoy Liquid Glass, basta escolher 检查更新 (Verificar atualizações) no menu da bandeja.
 
 ### Primeiros passos
 
@@ -118,4 +127,4 @@ Se você já usa o LiquidGlass, basta escolher 检查更新 (Verificar atualiza�
 
 ## Licença
 
-O LiquidGlass é distribuído sob a licença MIT. Veja os termos completos em [LICENSE](./LICENSE). Codex, Grok Bot, Obsidian e Telegram pertencem aos seus respectivos donos, e esta ferramenta não é afiliada a eles.
+O BigBBoy Liquid Glass é distribuído sob a licença MIT. Veja os termos completos em [LICENSE](./LICENSE). Codex, Grok Bot, Obsidian e Telegram pertencem aos seus respectivos donos, e esta ferramenta não é afiliada a eles.

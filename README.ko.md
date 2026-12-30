@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./assets/icon.png" alt="LiquidGlass Logo" width="112" />
+  <img src="./assets/icon.png" alt="BigBBoy Liquid Glass Logo" width="112" />
 </p>
 
-<h1 align="center">LiquidGlass</h1>
+<h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Codex, Grok Bot, Obsidian, Telegram에 같은 리퀴드 글래스 외관을 입혀 주는 Windows 도구 (<code>v3.3.44</code>)</strong>
+  <strong>Codex, Grok Bot, Obsidian, Telegram에 같은 리퀴드 글래스 외관을 입혀 주는 Windows 도구 (<code>v3.3.48</code>)</strong><br/>
+  제작자 <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
 <p align="center">
@@ -13,18 +14,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe"><strong>⬇ LiquidGlass.exe 다운로드</strong></a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ LiguidGlass.exe 다운로드</strong></a>
 </p>
 
-> [!NOTE]
-> **미리보기 안내**
-> 아래 Grok Bot과 Codex 화면은 이번 버전의 실제 테마 스타일과 예시 문구로 렌더링한 것입니다.
+> [!IMPORTANT]
+> **제작자 요청 · 개인용 무료, 상업적 사용 금지**
+>
+> 유료 재판매와 유료 서비스에 포함하는 행위는 삼가 주세요. v3.3.48의 [MIT 라이선스](./LICENSE)는 상업적 사용을 허용하며 기존 조건은 그대로 유지됩니다.
 
----
+## v3.3.48 릴리스 노트
 
-## v3.3.44 릴리스 노트
+트레이에서 네 앱을 한 번에 열거나 이름을 눌러 원하는 앱으로 전환할 수 있습니다. Microsoft Store 버전 Codex의 실행 문제와 Grok Bot의 연결 충돌 오판을 수정했습니다. Obsidian은 보관함을 고르기 전에 열 수 있고, Telegram은 창 테두리와 채팅 테마의 상태를 따로 표시합니다.
 
-**LiquidGlass v3.3.44**는 네 가지 앱을 맑은 리퀴드 글래스 스타일 하나로 맞추고, 라이트와 다크 모드를 함께 전환합니다.
+<details>
+<summary>v3.3.44 릴리스 노트</summary>
+
+**BigBBoy Liquid Glass v3.3.44**는 네 가지 앱을 맑은 리퀴드 글래스 스타일 하나로 맞추고, 라이트와 다크 모드를 함께 전환합니다.
 
 ### 주요 변경 사항
 
@@ -34,7 +39,11 @@
 4. **부드러운 테마 연동**: 라이트와 다크 연동 전환, 여러 Obsidian 보관함 사이의 그래프 전환을 개선했습니다.
 5. **더 믿을 수 있는 업데이트**: 앱, 파일 속성, 업데이트 목록의 버전 번호를 통일하고 업데이트 실패 후 복구를 개선했습니다.
 
+</details>
+
 ### 스크린샷
+
+아래 Grok Bot과 Codex 화면은 v3.3.44의 실제 테마 스타일과 예시 문구로 렌더링한 것입니다.
 
 <p align="center">
   <img src="./assets/demo-light.png" alt="라이트 모드" width="780" /><br/>
@@ -49,7 +58,7 @@
 
 ### 참고
 
-- 처음 연결할 때 LiquidGlass가 Codex와 Grok Bot을 다시 시작할 수 있으니 먼저 작업을 저장하세요.
+- 처음 연결할 때 BigBBoy Liquid Glass가 Codex와 Grok Bot을 다시 시작할 수 있으니 먼저 작업을 저장하세요.
 - 트레이 메뉴는 현재 중국어 간체만 지원합니다.
 - 이 저장소는 빌드된 프로그램만 제공하며 소스 코드는 포함하지 않습니다.
 
@@ -67,7 +76,7 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 ### 3. Obsidian
 
-등록된 보관함에 유리 외관 스타일과 그래프 연결 플러그인을 추가하며 노트 내용은 바꾸지 않습니다.
+승인한 보관함에 유리 외관 스타일과 그래프 연결 플러그인을 추가하며 노트 내용은 바꾸지 않습니다.
 
 ### 4. Telegram
 
@@ -87,7 +96,7 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 | 하려는 일 | 방법 |
 | --- | --- |
-| 시작 | `LiquidGlass.exe`를 두 번 클릭하면 시스템 트레이에서 실행됩니다 |
+| 시작 | `LiguidGlass.exe`를 두 번 클릭하면 시스템 트레이에서 실행됩니다 |
 | 연결 상태 확인 | 트레이 메뉴를 엽니다. ● 연결됨, ○ 연결 안 됨 |
 | 라이트 또는 다크 전환 | 트레이 메뉴 → 外观 (외관) |
 | Telegram 테마 파일 찾기 | 트레이 메뉴 → Telegram |
@@ -100,13 +109,13 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 ### 방법 1: 내려받아 바로 실행
 
-1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.44)에서 `LiquidGlass.exe`를 내려받습니다.
+1. [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.48)에서 `LiguidGlass.exe`를 내려받습니다.
 2. 고정된 폴더에 넣고 두 번 클릭해 실행합니다.
-3. Codex, Grok Bot, Obsidian 또는 Telegram을 열면 LiquidGlass가 자동으로 연결합니다.
+3. 연결할 앱을 선택하고 신뢰하는 Obsidian 보관함만 허용하세요. Telegram에서 채팅 테마를 적용한 뒤 확인하세요.
 
 ### 방법 2: 기존 사용자는 원클릭 업데이트
 
-이미 LiquidGlass를 쓰고 있다면 트레이 메뉴에서 检查更新 (업데이트 확인)을 누르면 됩니다.
+이미 BigBBoy Liquid Glass를 쓰고 있다면 트레이 메뉴에서 检查更新 (업데이트 확인)을 누르면 됩니다.
 
 ### 처음 시작하는 3단계
 
@@ -118,4 +127,4 @@ Codex 기본 창과 내장 브라우저에 통일된 리퀴드 글래스 스타�
 
 ## 라이선스
 
-LiquidGlass는 MIT 라이선스로 배포됩니다. 전체 내용은 [LICENSE](./LICENSE)를 참고하세요. Codex, Grok Bot, Obsidian, Telegram은 각 소유자의 제품이며 이 도구와 제휴 관계가 없습니다.
+BigBBoy Liquid Glass는 MIT 라이선스로 배포됩니다. 전체 내용은 [LICENSE](./LICENSE)를 참고하세요. Codex, Grok Bot, Obsidian, Telegram은 각 소유자의 제품이며 이 도구와 제휴 관계가 없습니다.

@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/icon.png" width="112" height="112" alt="LiquidGlass 紫色碎晶蝴蝶" />
+  <img src="./assets/icon.png" width="112" height="112" alt="BigBBoy Liquid Glass 紫色碎晶蝴蝶" />
 </p>
 
-<h1 align="center">LiquidGlass</h1>
+<h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>Windows x64 · v3.3.48 正式版</strong><br/>
-  作者 <a href="https://github.com/orchidboyjerry-coder"><strong>Jerry</strong></a> · 2026 年 12 月 30 日
+  <strong>Codex、Grok Bot、Obsidian 与 Telegram 液态玻璃主题 · Windows x64 · <code>v3.3.48</code></strong><br/>
+  作者 <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a> · 2026 年 12 月 30 日
 </p>
 
 <p align="center">
@@ -20,9 +20,14 @@
   <a href="./README.md"><strong>简体中文</strong></a> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.pt-BR.md">Português (BR)</a>
 </p>
 
+> [!IMPORTANT]
+> **作者声明 · 个人免费使用，禁止商用**
+>
+> 请勿将本软件用于商业用途、付费转售或捆绑进收费服务。此为作者的使用请求。v3.3.48 随附的 [MIT 许可证](./LICENSE) 允许商业使用，许可条款保持有效。
+
 **一个紫色蝴蝶托盘，管理 Codex、Obsidian、Grok Bot 和 Telegram。** 一键打开已安装的应用，切换浅色、深色或跟随 Windows，还能把 Obsidian 的关系图谱带到 Codex 主界面和右侧阅览器。
 
-> **已经在用 LiquidGlass？** 右击托盘中的紫色蝴蝶，选择「检查更新」。看完更新说明再确认，支持直升的旧版无需逐个安装中间版本。新用户请保留文件名 `LiguidGlass.exe`，第三个字母是 **g**。
+> **已经在用 BigBBoy Liquid Glass？** 右击托盘中的紫色蝴蝶，选择「检查更新」。看完更新说明再确认，支持直升的旧版无需逐个安装中间版本。新用户请保留文件名 `LiguidGlass.exe`，第三个字母是 **g**。
 
 ## v3.3.48 更新了什么
 
@@ -68,13 +73,13 @@
 
 ## 首次使用
 
-1. 下载 [LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe)，放在一个固定、可写的文件夹中，双击运行。四款客户端需自行安装。
+1. 下载 [LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe)，放在一个固定、可写的文件夹中，双击运行。四款客户端需自行安装。v3.3.48 程序内仍显示原名 LiquidGlass。
 2. 在统一接入窗口选择应用，只勾选你信任的 Obsidian 知识库。按需选择同时打开应用，点击「一键打开并美化」或「保存并接入」。
 3. 右击紫色蝴蝶查看每款应用的状态。需要调整时进入「管理接入」。如需开机登录后自动运行管理器，勾选「登录时启动 LiquidGlass」。
 
 | 遇到的提示 | 怎么做 |
 | --- | --- |
-| Codex 或 Grok Bot 等待接入 | 两款软件使用本机回环调试连接。仅在可信电脑上授权。按提示准备重开，先保存工作，等显示「已准备好」再正常退出相应客户端，保持 LiquidGlass 运行。 |
+| Codex 或 Grok Bot 等待接入 | 两款软件使用本机回环调试连接。仅在可信电脑上授权。按提示准备重开，先保存工作，等显示「已准备好」再正常退出相应客户端，保持 BigBBoy Liquid Glass 运行。 |
 | Obsidian 等待样式确认 | 在已授权的库中按需允许社区插件、启用伴侣和样式片段，打开关系图谱。 |
 | Telegram 窗框已生效，聊天区没有变化 | 进入「管理接入」→「复制并打开设置」，在 Telegram 的聊天背景设置中从文件选择，粘贴路径并应用。实际生效后再点「我已在客户端应用」。请勿把文件发送到聊天。 |
 
@@ -91,8 +96,6 @@
 
 ## 使用声明
 
-> **作者 Jerry 敬请用户勿作商业用途。** 本项目供个人免费使用。请勿商用、付费转售或捆绑进收费服务。未经授权，请勿使用 Jerry 的名义或紫色蝴蝶 Logo 暗示官方合作、授权或背书。
+**品牌与署名**　BigBBoy 是系列品牌，本软件由 oRCHIDBOY92JERRy 署名发布。未经授权，请勿以 BigBBoy、oRCHIDBOY92JERRy 或紫色蝴蝶 Logo 暗示官方合作、授权或背书。
 
-上述非商用请求表达作者意愿。v3.3.48 随附的 [MIT 许可证](./LICENSE) 允许商业使用，现有许可条款保持有效。
-
-LiquidGlass 是独立的第三方工具，与 Codex、Obsidian、Grok Bot 和 Telegram 的开发方没有隶属关系。本仓库提供 Windows 发行文件和使用说明。
+BigBBoy Liquid Glass 是独立的第三方工具，与 Codex、Obsidian、Grok Bot 和 Telegram 的开发方没有隶属关系。本仓库提供 Windows 发行文件和使用说明。
