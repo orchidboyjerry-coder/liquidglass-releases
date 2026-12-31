@@ -1,7 +1,7 @@
 {
-  "version": "3.3.44",
-  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.44/LiquidGlass.exe",
-  "sha256": "95e81fc2475546eb5db53489e22f73f33078d1965ebd2270f8f427a24369c649",
-  "size": 1752064,
-  "notes": "统一版本号，修复 Grok Bot 输入栏、预览和聊天排版，修正 Codex 表格与动态状态分色，解决双页发现循环提前重入，改进主题联动、多库图谱切换及更新恢复。"
+  "version": "3.3.50",
+  "url": "https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.50/LiguidGlass.exe",
+  "sha256": "1d79f182aea964f655c0f0340100bdd701d879c1d1b8805b12b9ae56f20f3a16",
+  "size": 2733056,
+  "notes": "优化 Codex 与 Obsidian 动态知识图谱流畅度，修复鼠标悬停及节点变色后图谱运动突然卡顿的问题。改进左右窗口同步，减少重复传输、解析及内存分配。保留全部节点、连线、光晕及原有液态玻璃视觉效果。"
 }

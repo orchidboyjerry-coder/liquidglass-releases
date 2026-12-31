@@ -5,7 +5,7 @@
 <h1 align="center">BigBBoy Liquid Glass</h1>
 
 <p align="center">
-  <strong>A small Windows tool that gives Codex, Grok Bot, Obsidian and Telegram one shared liquid glass look (<code>v3.3.49</code>)</strong><br/>
+  <strong>Rust-powered liquid glass themes for four Windows x64 apps, with a live graph in Codex · <code>v3.3.50</code></strong><br/>
   Author <a href="https://github.com/orchidboyjerry-coder"><strong>oRCHIDBOY92JERRy</strong></a>
 </p>
 
@@ -15,28 +15,103 @@
 
 <p align="center">
   <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/LiguidGlass.exe"><strong>⬇ Download LiguidGlass.exe</strong></a> ·
-  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49">Release page v3.3.49</a>
+  <a href="https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.50">Release page v3.3.50</a>
 </p>
 
 > [!IMPORTANT]
-> **BigBBoy · Free for personal use only. All commercial use is prohibited.**
+> **BigBBoy · Free for personal use only. All forms of commercial use are strictly prohibited.**
 >
 > The [personal use license](./LICENSE) prohibits direct and indirect commercial use, including internal business use, paid services, commercial bundling and resale.
 >
 > These terms cover new material released under this license. The published v3.3.48 retains its [original MIT license](./notices/MIT-LiquidGlass.txt). Prior grants remain in effect.
 
-## What’s new in v3.3.49
+Manage Codex, Obsidian, Grok Bot and Telegram Desktop from the purple butterfly in the system tray. Choose the apps and vaults you trust. The manager remembers your choices and reconnects when the apps are ready.
+
+## What’s new in v3.3.50
+
+**Smoother graph motion across the Codex window and viewer**
+
+- **Smoother movement.** Rust coordinates a shared timeline. Codex draws intermediate positions between consecutive readings from the Obsidian graph, reducing visible steps and pauses.
+- **Hovering no longer interrupts motion.** Highlight and color changes can reach a node without resetting animation across the whole graph.
+- **Better synchronization.** The main pane and the embedded viewer on the right follow the same timeline. A pane that falls behind can catch up independently.
+- **Less repeated work.** When the graph structure stays the same, the bridge sends only changed node properties alongside the coordinates. Reusing memory for pointer hit testing also reduces allocations.
+- **Visuals preserved.** All nodes, links, glows, drag interactions, glass layers, transparency and light and dark themes remain intact.
+
+> In a test with a 60 Hz display, 153 nodes and 261 links, the first 18 seconds showed about 56 motion updates per second on the left and 60 on the right, up from about 26 on each side in v3.3.49. These are changes in rendered node positions. Results vary with hardware, graph size and app load. Busy apps may still pause briefly.
+
+<details>
+<summary>Verify the v3.3.50 download</summary>
+
+- [Download this version · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.50/LiguidGlass.exe) · 2,733,056 bytes
+- SHA-256 `1D79F182AEA964F655C0F0340100BDD701D879C1D1B8805B12B9AE56F20F3A16`
+- [Update manifest](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/latest/download/latest.json)
+
+</details>
+
+## Features and how to use them
+
+| App | What you’ll see |
+| --- | --- |
+| **Codex** | The translucent sidebar, conversations and embedded viewer share a layered glass finish. Tables keep fine dividers. Green, amber and red text distinguish pass, partial and fail. |
+| **Obsidian** | Glass surfaces frame the workspace and sidebar. The native graph keeps its nodes, links, motion and colors. You choose each vault separately. The manager backs up managed settings before enabling the companion and styles. |
+| **Grok Bot** | The native title bar, sidebar, input area and chat bubbles follow the light or dark theme. Long messages wrap, and wide code blocks scroll horizontally. |
+| **Telegram Desktop** | The native window frame gets a glass finish. Chats use an opaque background so text behind the window does not show through. The frame and chat theme have separate status indicators. |
+
+### How the graph works across windows
+
+Open the native graph in an authorized vault. Once the companion connects, real nodes and links appear behind Codex. The main pane and supported pages in the right-hand viewer share node positions, highlights and connecting lines. Hovering over a node or dragging it in Codex also affects the corresponding node in Obsidian. Grok Bot and Telegram share the visual theme only.
+
+> The graph can show note names. Check what is visible before recording or sharing your screen.
+
+### Screenshots
+
+The Grok Bot and Codex previews below are rendered with the v3.3.44 theme styles and sample text.
+
+<p align="center">
+  <img src="./assets/demo-light.png" alt="Light mode" width="780" /><br/>
+  <sub><b>Light mode</b> · Cool silver-gray, translucent glass</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/demo-dark.png" alt="Dark mode" width="780" /><br/>
+  <sub><b>Dark mode</b> · Subtle glass layers on a calm dark base</sub>
+</p>
+
+## Installation and first steps
+
+1. Install the desktop apps you want to use. Download `LiguidGlass.exe` and keep that filename, with a lowercase **g** as the third letter. Put it in a permanent writable folder and double-click it. The tray menu is in Simplified Chinese.
+2. The manager detects supported apps. Select your apps and trusted Obsidian vaults, then choose 保存并接入 (Save and connect) or 一键打开并美化 (Open and apply). Use 管理接入 (Manage connections) to change your choices.
+3. Right-click the purple butterfly. 一键打开全部软件 opens the installed apps together. Select an app by name to open it or bring it forward. 外观 switches between light, dark and the Windows setting. 登录时启动 LiquidGlass starts the manager at sign-in.
+
+### Connections and updates
+
+| Step | What to do |
+| --- | --- |
+| **Getting ready** | Codex and Grok Bot use a local loopback connection. Authorize them only on a trusted PC. If a restart is requested, save your work and wait for 已准备好 (Ready). Quit that app normally and leave the manager running. |
+| **Obsidian** | Only enable community plugins in vaults you trust. Allow the companion and CSS snippet if prompted, reopen the vault if needed, then open Graph view. |
+| **Telegram Desktop** | Under 管理接入, choose 复制并打开设置 (Copy path and open settings). In Telegram’s chat background settings, choose a file, paste the path and apply the theme. Select 我已在客户端应用 only after it takes effect. Do not send the file in a chat. The manager remembers the link and updates the light or dark theme file. Telegram controls the chat appearance. |
+| **Reconnecting** | Authorized apps usually reconnect on reopening. If an app update breaks the connection, save your work, quit the app normally and open it from the butterfly. Changes to the account, installation or trusted shortcut may require confirmation. |
+| **Updating** | Use 检查更新 (Check for updates) or 更新到 v3.3.50. Review both versions and the release notes. Only 确认更新 (Confirm) downloads and verifies the new file. Choose 暂不更新 (Later) or close the window to stay on the current version. Supported versions can upgrade directly. |
+
+## Quick Reference
+
+| Goal | How |
+| --- | --- |
+| Start | Double-click `LiguidGlass.exe`. It runs in the system tray. |
+| Check connection status | Open the tray menu · ● connected, ○ not connected |
+| Switch light or dark | Tray menu → 外观 (Appearance) |
+| Find the Telegram theme file | Tray menu → Telegram |
+| Update to a new version | Tray menu → 检查更新 (Check for updates) |
+| Quit | Tray menu → 退出 (Exit) |
+
+## Earlier releases
+
+<details>
+<summary>What’s new in v3.3.49</summary>
 
 - **Less work per frame.** The Codex main window and right-hand viewer make fewer copies of the entire graph layer when the canvases align and no node is highlighted.
 - **Consistent node positions.** Both panes share one set of coordinates, reducing duplicate updates. Nodes no longer jump back to an earlier position when you first move the pointer into the viewer after the graph moves.
 - **Same look and controls.** Nodes, links, hover highlights, dragging, and light, dark and system modes are unchanged. All 72 reference images matched in isolated tests. Performance varies by device and workload.
-
-<details>
-<summary>Verify the v3.3.49 download</summary>
-
-- [Download this version · LiguidGlass.exe](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/LiguidGlass.exe) · 2,718,208 bytes
-- SHA-256 `2EDB52D40D14E62DA2C94E7BB7864AC63ADCFF9CAC56A5FCC07C4A976553DFEC`
-- [Update manifest](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/download/v3.3.49/latest.json)
 
 </details>
 
@@ -62,92 +137,10 @@ Open all four apps from the tray or switch to one by name. This release fixes Mi
 
 </details>
 
-### Screenshots
-
-The Grok Bot and Codex previews below are rendered with the v3.3.44 theme styles and sample text.
-
-<p align="center">
-  <img src="./assets/demo-light.png" alt="Light mode" width="780" /><br/>
-  <sub><b>Light mode</b> · Cool silver-gray, translucent glass</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/demo-dark.png" alt="Dark mode" width="780" /><br/>
-  <sub><b>Dark mode</b> · Subtle glass layers on a calm dark base</sub>
-</p>
-
-
-### Notes
-
-- On first connection, BigBBoy Liquid Glass may restart Codex and Grok Bot, so save your work first.
-- The tray menu is currently available in Simplified Chinese only.
-- This repository provides the compiled program only and contains no source code.
-
----
-
-## Features and How to Use
-
-### 1. Codex and its built-in browser
-
-Applies one liquid glass style to the Codex main window and its built-in browser, with the Obsidian graph shown in the background.
-
-### 2. Grok Bot
-
-Restyles the sidebar, chat bubbles, input bar and title bar in the same glass palette.
-
-### 3. Obsidian
-
-Adds the glass appearance styles and a companion graph bridge plugin to authorized vaults without changing your notes.
-
-### 4. Telegram
-
-Creates a matching Telegram theme in the same glass palette while keeping a plain chat background.
-
-### 5. Light and dark
-
-Pick light, dark or follow Windows under Appearance in the tray, and the apps switch together.
-
-### 6. One-click updates
-
-Choose Check for updates in the tray. After you confirm, it downloads, verifies, replaces and restarts automatically.
-
----
-
-## Quick Reference
-
-| Goal | How |
-| --- | --- |
-| Start | Double-click `LiguidGlass.exe`; it lives in the system tray |
-| Check connection status | Open the tray menu: ● connected, ○ not connected |
-| Switch light or dark | Tray menu → 外观 (Appearance) |
-| Find the Telegram theme file | Tray menu → Telegram |
-| Update to a new version | Tray menu → 检查更新 (Check for updates) |
-| Quit | Tray menu → 退出 (Exit) |
-
----
-
-## Installation and First Steps
-
-### Option 1: Download and run
-
-1. Download `LiguidGlass.exe` from [GitHub Releases](https://github.com/orchidboyjerry-coder/liquidglass-releases/releases/tag/v3.3.49).
-2. Put it in a permanent folder and double-click it.
-3. Choose the apps you want to connect and authorize only trusted Obsidian vaults. Apply the chat theme in Telegram before confirming it.
-
-### Option 2: One-click update for existing users
-
-If you already use BigBBoy Liquid Glass, just choose 检查更新 (Check for updates) in the tray menu.
-
-### First steps
-
-1. **Check connections**: open the tray menu and look for ● next to each app.
-2. **Pick a look**: choose light, dark or follow system under Appearance.
-3. **Apply the Telegram theme**: locate the theme file from the tray, then open and apply it in Telegram.
-
----
-
 ## License
 
-[BigBBoy Personal Non-Commercial License 1.0](./LICENSE)
+**Free for personal use only. All forms of commercial use are strictly prohibited.**
 
-Codex, Grok Bot, Obsidian and Telegram belong to their respective owners, and this tool is not affiliated with them.
+[BigBBoy · Personal use license 1.0](./LICENSE) · [Earlier license and copyright (v3.3.48)](./notices/MIT-LiquidGlass.txt)
+
+This repository distributes Windows binaries and documentation. BigBBoy Liquid Glass is an independent third-party tool and is not affiliated with the developers of the supported apps.
